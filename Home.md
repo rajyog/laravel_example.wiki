@@ -11,3 +11,9 @@
 * migrations<br>
 * password_resets<br>
 * users<br>
+
+**Laravel Authentication**<br>
+Install Laravel UI<br>
+`composer require laravel/ui`<br>
+
+
