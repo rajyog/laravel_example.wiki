@@ -29,4 +29,7 @@ Step up Auth Scaffolding<br>
 `php artisan ui vue --auth`<br>
 `php artisan ui react --auth`<br>
 
+**Run npm install && npm run dev command**<br>
+`npm install && npm run dev`<br>
+
 
