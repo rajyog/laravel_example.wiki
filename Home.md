@@ -15,5 +15,9 @@
 **Laravel Authentication**<br>
 Install Laravel UI<br>
 `composer require laravel/ui`<br>
+Step up Auth Scaffolding<br>
+`php artisan ui bootstrap --auth`
+`php artisan ui vue --auth`
+`php artisan ui react --auth`
 
 
