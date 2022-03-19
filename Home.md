@@ -7,8 +7,8 @@ composer create-project laravel/laravel:^8.0 example-app<br>
 cd example-app<br>
 php artisan serve<br>
 
-Migrate Default Database
-php artisan migrate
+**Migrate Default Database**
+php artisan migrate<br>
 failed_jobs<br>
 migrations<br>
 password_resets<br>
