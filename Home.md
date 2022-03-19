@@ -1,8 +1,17 @@
 ### Welcome to the laravel_example wiki!
 
-**How to create a laravel project**<br>
+**Set Up Laravel Project**<br>
 `composer create-project laravel/laravel:^8.0 example-app`<br>
 `cd example-app`<br>
+
+**Set Up Database Details in ENV**<br>
+DB_CONNECTION=mysql<br>
+DB_HOST=127.0.0.1<br>
+DB_PORT=3306<br>
+DB_DATABASE=example-app<br>
+DB_USERNAME=root<br>
+DB_PASSWORD=root<br>
+
 `php artisan serve`<br>
 
 **Migrate Default Database**<br>
