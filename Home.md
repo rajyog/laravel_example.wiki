@@ -1,5 +1,3 @@
-
-***
 Welcome to the laravel_example wiki!
 
 **how to create a laravel project**<br>
@@ -8,17 +6,8 @@ cd example-app<br>
 php artisan serve<br>
 
 **Migrate Default Database**<br>
-php artisan migrate
-***
-<br>
+`php artisan migrate<`br>
 failed_jobs<br>
 migrations<br>
-***
-
 password_resets<br>
 users<br>
-***
-
-***
-
-***
